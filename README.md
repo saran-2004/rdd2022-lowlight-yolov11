@@ -36,3 +36,9 @@ physically motivated darkening + shot/read noise pipeline.
 
 See the Limitations section at the end of the notebook (single seed, small test set,
 synthetic darkness, R5's gate designed after seeing R4's results).
+
+## Contributors
+
+- [Saran](https://github.com/saran-2004)
+- [Rinu](https://github.com/rinuannvarghese05-bit)
+- [clearlynew](https://github.com/clearlynew)
